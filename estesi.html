@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Amal E.H.B. · Abogada para particulares en Manresa</title>
+
+<meta name="description" content="Abogada colegiada en Manresa. Derecho familiar, extranjería, penal y civil. Defensa firme, clara y humana para personas particulares.">
+
+<!-- SEO + Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LegalService",
+  "name":"Amal E.H.B. Abogada",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Ctra. de Vic, 66",
+    "addressLocality":"Manresa",
+    "addressCountry":"ES"
+  },
+  "telephone":"+34632399569",
+  "areaServed":"Manresa",
+  "priceRange":"€€"
+}
+</script>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ================== VARIABLES ================== */
+:root{
+  --bg:#0b0c12;
+  --panel:#151826;
+  --white:#ffffff;
+  --muted:#b7bdd4;
+  --purple:#7b4ae2;
+  --purple-soft:#9c7bff;
+  --accent:#e0d3ff;
+  --line:rgba(255,255,255,.06);
+}
+
+/* ================== RESET ================== */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:Inter,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.8;
+}
+
+/* ================== NAV ================== */
+nav{
+  position:fixed;
+  top:0;width:100%;
+  background:rgba(11,12,18,.85);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  z-index:999;
+}
+.nav{
+  max-width:1200px;
+  margin:auto;
+  padding:1rem 2rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo{
+  font-family:"Playfair Display",serif;
+  font-size:1.6rem;
+}
+nav ul{display:flex;gap:1.5rem}
+nav li{list-style:none}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--white)}
+
+/* ================== HERO ================== */
+header{
+  padding:9rem 2rem 7rem;
+  background:
+    radial-gradient(circle at 80% 20%,rgba(123,74,226,.35),transparent 45%),
+    radial-gradient(circle at 10% 90%,rgba(123,74,226,.18),transparent 50%);
+}
+.hero{
+  max-width:1200px;
+  margin:auto;
+}
+.hero h1{
+  font-family:"Playfair Display",serif;
+  font-size:3.6rem;
+  max-width:900px;
+  line-height:1.15;
+}
+.hero h1 span{color:var(--accent)}
+.hero p{
+  margin-top:2rem;
+  max-width:620px;
+  color:var(--muted);
+  font-size:1.05rem;
+}
+.hero-actions{
+  margin-top:3rem;
+  display:flex;
+  gap:1rem;
+}
+.btn{
+  padding:1rem 2rem;
+  border-radius:30px;
+  font-size:.95rem;
+  text-decoration:none;
+  transition:.3s;
+}
+.btn-main{
+  background:var(--purple);
+  color:white;
+}
+.btn-main:hover{background:var(--purple-soft)}
+.btn-ghost{
+  border:1px solid rgba(255,255,255,.25);
+  color:white;
+}
+.btn-ghost:hover{border-color:var(--purple)}
+
+/* ================== SECTIONS ================== */
+section{padding:6.5rem 2rem}
+.container{max-width:1200px;margin:auto}
+.title{
+  font-family:"Playfair Display",serif;
+  font-size:2.5rem;
+  margin-bottom:1.2rem;
+}
+.subtitle{
+  color:var(--muted);
+  max-width:760px;
+  margin-bottom:3.5rem;
+}
+
+/* ================== SERVICES ================== */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:2rem;
+}
+.service{
+  background:var(--panel);
+  padding:2.4rem;
+  border-radius:18px;
+  border:1px solid var(--line);
+  transition:.4s;
+}
+.service:hover{
+  transform:translateY(-6px);
+  border-color:rgba(123,74,226,.5);
+}
+.service h3{
+  color:var(--accent);
+  margin-bottom:.7rem;
+}
+
+/* ================== METHOD ================== */
+.process{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:2rem;
+}
+.step{
+  background:linear-gradient(160deg,var(--panel),#101220);
+  padding:2rem;
+  border-radius:16px;
+}
+.step span{
+  color:var(--purple);
+  font-weight:600;
+  font-size:.85rem;
+}
+
+/* ================== EXPECTATIONS ================== */
+.expect{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2.5rem;
+}
+.expect ul{list-style:none}
+.expect li{
+  margin-bottom:1rem;
+  color:var(--muted);
+}
+.expect li strong{color:var(--white)}
+
+/* ================== FAQ ================== */
+details{
+  background:var(--panel);
+  padding:1.6rem;
+  border-radius:14px;
+  margin-bottom:1rem;
+  border:1px solid var(--line);
+}
+summary{
+  cursor:pointer;
+  font-weight:500;
+}
+details p{
+  margin-top:1rem;
+  color:var(--muted);
+}
+
+/* ================== CONTACT ================== */
+.contact{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:3rem;
+}
+.card{
+  background:var(--panel);
+  padding:2.7rem;
+  border-radius:20px;
+}
+input,textarea{
+  width:100%;
+  padding:1rem;
+  margin-bottom:1rem;
+  background:#0b0d18;
+  border:1px solid rgba(255,255,255,.12);
+  color:white;
+  border-radius:10px;
+}
+button{
+  width:100%;
+  padding:1rem;
+  border:none;
+  border-radius:30px;
+  background:var(--purple);
+  color:white;
+  font-weight:500;
+  cursor:pointer;
+}
+button:hover{background:var(--purple-soft)}
+
+/* ================== FOOTER ================== */
+footer{
+  padding:3rem 2rem;
+  text-align:center;
+  color:var(--muted);
+  border-top:1px solid var(--line);
+  font-size:.9rem;
+}
+
+/* ================== WHATSAPP ================== */
+#wa{
+  position:fixed;
+  bottom:2rem;right:2rem;
+  width:64px;height:64px;
+  background:#25D366;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 10px 30px rgba(0,0,0,.45);
+  z-index:999;
+}
+#wa svg{width:32px;fill:white}
+
+/* ================== RESPONSIVE ================== */
+@media(max-width:900px){
+  .hero h1{font-size:2.7rem}
+  .expect,.contact{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav">
+    <div class="logo">Amal E.H.B.</div>
+    <ul>
+      <li><a href="#especialidades">Especialidades</a></li>
+      <li><a href="#metodo">Método</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="https://www.instagram.com/abogada.amalehb" target="_blank">Instagram</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="hero">
+    <h1>Defensa legal <span>real</span> para personas que no pueden permitirse errores</h1>
+    <p>
+      Abogada colegiada en Manresa. Trabajo exclusivamente con personas particulares en momentos legales delicados,
+      ofreciendo claridad, estrategia y una defensa firme sin falsas promesas.
+    </p>
+    <div class="hero-actions">
+      <a href="#contacto" class="btn btn-main">Solicitar consulta</a>
+      <a href="#especialidades" class="btn btn-ghost">Ver especialidades</a>
+    </div>
+  </div>
+</header>
+
+<section id="especialidades">
+  <div class="container">
+    <h2 class="title">Especialidades legales</h2>
+    <p class="subtitle">
+      No llevo casos en masa. Cada asunto requiere atención, estudio y responsabilidad.
+    </p>
+
+    <div class="services">
+      <div class="service"><h3>Derecho Familiar</h3><p>Divorcios, custodias, pensiones, mediación y conflictos familiares.</p></div>
+      <div class="service"><h3>Extranjería</h3><p>Arraigos, permisos de residencia, nacionalidad española.</p></div>
+      <div class="service"><h3>Derecho Penal</h3><p>Defensa penal, asistencia al detenido y procedimientos penales.</p></div>
+      <div class="service"><h3>Derecho Civil</h3><p>Contratos, herencias, reclamaciones y conflictos civiles.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="container">
+    <h2 class="title">Mi forma de trabajar</h2>
+    <div class="process">
+      <div class="step"><span>01</span><p>Escucho tu situación con atención y respeto.</p></div>
+      <div class="step"><span>02</span><p>Te explico tus opciones con total claridad.</p></div>
+      <div class="step"><span>03</span><p>Diseñamos una estrategia realista.</p></div>
+      <div class="step"><span>04</span><p>Te acompaño hasta la resolución.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="title">Qué puedes esperar de mí (y qué no)</h2>
+    <div class="expect">
+      <ul>
+        <li><strong>✔</strong> Honestidad absoluta</li>
+        <li><strong>✔</strong> Confidencialidad total</li>
+        <li><strong>✔</strong> Comunicación clara</li>
+        <li><strong>✔</strong> Compromiso real</li>
+      </ul>
+      <ul>
+        <li><strong>✘</strong> Promesas irreales</li>
+        <li><strong>✘</strong> Lenguaje confuso</li>
+        <li><strong>✘</strong> Silencios prolongados</li>
+        <li><strong>✘</strong> Abandonar tu caso</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <h2 class="title">Preguntas frecuentes</h2>
+
+    <details><summary>¿Cuánto cuesta una consulta?</summary><p>Depende del caso. Siempre informo del coste antes de iniciar cualquier actuación.</p></details>
+    <details><summary>¿Atiendes urgencias?</summary><p>Sí, especialmente en derecho penal y familiar.</p></details>
+    <details><summary>¿Puedo escribir por WhatsApp?</summary><p>Sí, es la vía más rápida para solicitar una primera cita.</p></details>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="container contact">
+    <div class="card">
+      <h2 class="title">Contacto directo</h2>
+      <p>📞 632 39 95 69</p>
+      <p>📍 Ctra. de Vic, 66 · Manresa</p>
+      <p>📷 @abogada.amalehb</p>
+    </div>
+    <div class="card">
+      <h2 class="title">Solicita tu consulta</h2>
+      <form>
+        <input placeholder="Nombre" required>
+        <input placeholder="Teléfono o email" required>
+        <textarea rows="4" placeholder="Describe brevemente tu situación"></textarea>
+        <button>Enviar solicitud</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 · Amal E.H.B. · Abogada colegiada ICA Manresa  
+  <br>Ética profesional · Confidencialidad · Responsabilidad legal
+</footer>
+
+<a id="wa" href="https://wa.me/34632399569?text=Hola%20Amal,%20necesito%20una%20consulta%20legal" target="_blank">
+  <svg viewBox="0 0 24 24"><path d="M20.52 3.48a11.9 11.9 0 00-17 17L2 22l3.52-.52a11.9 11.9 0 0015-18z"/></svg>
+</a>
+
+</body>
+</html>
